@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.357.0"
+  version: "1.4.363.0"
 
 package:
   name: vulkan-utility-libraries
@@ -10,12 +10,10 @@ package:
 # Vulkan SDK components use vulkan-sdk-* tags for stable releases.
 source:
   url: https://github.com/KhronosGroup/Vulkan-Utility-Libraries/archive/refs/tags/vulkan-sdk-${{ version }}.tar.gz
-  sha256: 6d450436aea4a821d7b0d8bb914c2e375088d98eeeaad0fbf059fdb06ac937f4
-  patches:
-    - build-shared-libraries.patch
+  sha256: a5308b62e3bac84cf45c4d7dd5b830aabace4847fdb71f4fd7db3be034c2bebf
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
@@ -51,3 +49,4 @@ about:
 extra:
   recipe-maintainers:
     - wolfv
+    - JarrettSJohnson
